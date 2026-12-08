@@ -15,9 +15,9 @@ Star totals come from the original year READMEs where available. Solution progre
 
 | Year | From the year directory |
 | --- | --- |
-| 2022 | Run `deno run --allow-read=. mod.ts` and choose a day. Place local input in `day_NN/input.txt`. |
+| 2022 | Run `deno run --allow-read=. mod.ts` and choose a day. Save the full puzzle input in `day_NN/input.txt`, including the crate drawing for day 5. |
 | 2023 | Run `npm ci` followed by `npm start` and choose a day. Place local input in `src/day_NN/input.txt`. |
-| 2025 | Run `composer install` followed by `php run.php 1` for day 1. Place local input in `src/DayNN/input.txt`. See the [2025 guide](2025/README.md) for more commands. |
+| 2025 | Run `composer install` followed by `php run.php 1` for day 1. See the [2025 guide](2025/README.md) for input paths and example mode. |
 | 2026 | Run `cargo run -- 1` for day 1 or `cargo run -- all` for all implemented days. See the [2026 guide](2026/README.md) for input paths and testing. |
 
 Keep new personal puzzle inputs and copies of puzzle text out of Git. See the [Advent of Code FAQ](https://adventofcode.com/about).

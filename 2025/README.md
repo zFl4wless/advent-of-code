@@ -10,7 +10,9 @@ My solutions for [Advent of Code 2025](https://adventofcode.com/2025) written in
 composer install
 ```
 
-2. Run solutions:
+2. Save your personal puzzle input as `src/DayNN/input.txt`. For example mode, save a local example as `src/DayNN/example.txt`. Use the two-digit day number for `NN`. Git ignores both files.
+
+3. Run solutions:
 
 ```bash
 # Run all days
