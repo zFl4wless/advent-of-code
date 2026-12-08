@@ -1,0 +1,21 @@
+# Local editor and operating system files
+.DS_Store
+.idea/
+
+# Build artifacts and dependencies
+/2023/node_modules/
+/2023/src/**/*.js
+/2023/src/**/*.js.map
+/2025/vendor/
+/2026/target/
+
+# Credentials and local puzzle data
+.env
+.env.*
+!.env.example
+!.env.sample
+/2022/day_*/input.txt
+/2023/src/day_*/input.txt
+/2025/src/Day*/input.txt
+/2026/inputs/
+/2026/examples/
