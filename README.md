@@ -1,15 +1,15 @@
-# 🎄 Advent of Code
+# Advent of Code
 
 My December puzzle solutions in TypeScript, PHP, and Rust. Each year runs on its own.
 
 ## The calendar
 
-| Year | Stack | Recorded stars | In the repo |
-| :--- | :--- | :--- | :--- |
-| [**2026**](2026/) | Rust · Cargo | — | Runner and day template |
-| [**2025**](2025/) | PHP · Composer | ⭐ **14 / 24** | Both parts of days 1–7 |
-| [**2023**](2023/) | TypeScript · Node.js | — | Both parts of days 1–2 |
-| [**2022**](2022/) | TypeScript · Deno | ⭐ **22 / 50** | Both parts of days 1–13, plus day 14 part 1 |
+| Year | Stack | Recorded stars |
+| :--- | :--- | :--- |
+| [**2026**](2026/) | Rust · Cargo | — |
+| [**2025**](2025/) | PHP · Composer | ⭐ **14 / 24** |
+| [**2023**](2023/) | TypeScript · Node.js | — |
+| [**2022**](2022/) | TypeScript · Deno | ⭐ **22 / 50** |
 
 _Star counts come from the original year READMEs. A dash means no count was recorded._
 
