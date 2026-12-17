@@ -1,23 +1,73 @@
-# Advent of Code
+# 🎄 Advent of Code
 
-My [Advent of Code](https://adventofcode.com/) solutions, organized by year. Each year has its own runner and dependencies.
+My December puzzle solutions in TypeScript, PHP, and Rust. Each year runs on its own.
 
-| Year | Language and runtime | Star progress | Solution progress |
-| --- | --- | --- | --- |
-| [2022](2022/) | TypeScript · Deno | 22/50 recorded in the year README | 27 parts marked complete in the README and commit history |
-| [2023](2023/) | TypeScript · Node.js | Unverified | Both parts of days 1–2 marked complete in the commit history |
-| [2025](2025/) | PHP · Composer | 14/24 recorded in the year README | Both parts of days 1–7 |
-| [2026](2026/) | Rust · Cargo | Unverified | 0 parts implemented |
+## The calendar
 
-Star totals come from the original year READMEs where available. Solution progress comes from the repository and can be ahead of the recorded stars. Account totals have not been independently confirmed on Advent of Code.
+| Year | Stack | Recorded stars | In the repo |
+| :--- | :--- | :--- | :--- |
+| [**2026**](2026/) | Rust · Cargo | — | Runner and day template |
+| [**2025**](2025/) | PHP · Composer | ⭐ **14 / 24** | Both parts of days 1–7 |
+| [**2023**](2023/) | TypeScript · Node.js | — | Both parts of days 1–2 |
+| [**2022**](2022/) | TypeScript · Deno | ⭐ **22 / 50** | Both parts of days 1–13, plus day 14 part 1 |
+
+_Star counts come from the original year READMEs. A dash means no count was recorded._
 
 ## Run a year
 
-| Year | From the year directory |
-| --- | --- |
-| 2022 | Run `deno run --allow-read=. mod.ts` and choose a day. Save the full puzzle input in `day_NN/input.txt`, including the crate drawing for day 5. |
-| 2023 | Run `npm ci` followed by `npm start` and choose a day. Place local input in `src/day_NN/input.txt`. |
-| 2025 | Run `composer install` followed by `php run.php 1` for day 1. See the [2025 guide](2025/README.md) for input paths and example mode. |
-| 2026 | Run `cargo run -- 1` for day 1 or `cargo run -- all` for all implemented days. See the [2026 guide](2026/README.md) for input paths and testing. |
+Start in the year’s directory and save your puzzle input at the path shown below.
 
-Keep new personal puzzle inputs and copies of puzzle text out of Git. See the [Advent of Code FAQ](https://adventofcode.com/about).
+<details>
+<summary><strong>2026</strong> · Rust</summary>
+
+Save `inputs/day01.txt` for day 1 or `examples/day01.txt` for `--example`. The runner skips parts until you implement them.
+
+```sh
+cargo run -- 1
+cargo run -- all
+cargo test
+```
+
+See the [2026 guide](2026/README.md) for adding days and choosing a part.
+
+</details>
+
+<details>
+<summary><strong>2025</strong> · PHP</summary>
+
+Save `src/Day01/input.txt` for day 1. Use `src/Day01/example.txt` for example mode.
+
+```sh
+composer install
+php run.php 1
+php run.php 1 -e
+```
+
+See the [2025 guide](2025/README.md) for requirements and additional commands.
+
+</details>
+
+<details>
+<summary><strong>2023</strong> · TypeScript</summary>
+
+Save `src/day_01/input.txt` for day 1, then choose a day at the prompt.
+
+```sh
+npm ci
+npm start
+```
+
+</details>
+
+<details>
+<summary><strong>2022</strong> · TypeScript</summary>
+
+Save `day_01/input.txt` for day 1, then choose a day at the prompt. Include the crate drawing in the day 5 input.
+
+```sh
+deno run --allow-read=. mod.ts
+```
+
+</details>
+
+Keep puzzle inputs and copies of puzzle text local. [Advent of Code FAQ](https://adventofcode.com/about)
